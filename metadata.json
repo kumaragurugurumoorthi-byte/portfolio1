@@ -1,0 +1,7 @@
+{
+  "name": "Recycle Smart",
+  "description": "A Swiss-style, grid-based recycling assistant powered by Gemini AI to identify waste and earn rewards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
